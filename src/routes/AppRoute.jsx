@@ -15,7 +15,6 @@ export const AppRoute = () => {
             <Routes>
                 <Route path='/'element={<Master/>}>
                     <Route index element={<ProductList/>}/>
-                    <Route path='/create' element={<AddProduct/>} />
                     <Route path='/edit/:id' element={<EditProduct/>}/>
                 </Route>
             </Routes>
